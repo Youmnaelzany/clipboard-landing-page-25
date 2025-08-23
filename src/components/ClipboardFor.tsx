@@ -5,11 +5,11 @@ const ClipboardFor = () => {
   return (
     <section className="py-32">
       <Wrapper className="flex items-center justify-center gap-14 md:gap-12 flex-col">
-        <div className="flex items-center justify-center text-center flex-col gap-4 max-w-[312px] md:max-w-[616px] lg:max-w-[730px] mx-auto">
-          <h2 className="text-[#4C545C] font-semibold text-[28px] leading-[125%] tracking-[-0.5px] md:text-4xl md:tracing-[-0.6px]">
+        <div className="flex items-center justify-center text-center flex-col gap-4 max-w-[19.5rem] md:max-w-[38.5rem] lg:max-w-[45.625rem] mx-auto">
+          <h2 className="text-[#4C545C] font-semibold text-[1.75rem] leading-[125%] tracking-[-0.031rem] md:text-4xl md:tracing-[-0.037rem]">
             Keep track of your snippets
           </h2>
-          <p className="text-[#9EABB2] font-normal leading-[150%] text-base tracking-[0.15px] md:text-xl">
+          <p className="text-[#9EABB2] font-normal leading-[150%] text-base tracking-[0.009rem] md:text-xl">
             Clipboard instantly stores any item you copy in the cloud, meaning
             you can access your snippets immediately on all your devices. Our
             Mac and iOS apps will help you organize everything.

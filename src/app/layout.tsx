@@ -22,7 +22,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${baiJamjuree.className} bg-[#F5F7F7] relative antialiased`}
+        className={`${baiJamjuree.className} bg-white relative antialiased`}
       >
         <Image
           src="/bg-header-mobile.png"
