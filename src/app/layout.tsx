@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Bai_Jamjuree } from "next/font/google";
+import Image from "next/image";
+
 import "./globals.css";
 
 const baiJamjuree = Bai_Jamjuree({
@@ -19,7 +21,23 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${baiJamjuree.className} bg-[#F5F7F7]  antialiased`}>
+      <body
+        className={`${baiJamjuree.className} bg-[#F5F7F7] relative antialiased`}
+      >
+        <Image
+          src="/bg-header-mobile.png"
+          alt="Illustration"
+          width={375}
+          height={363}
+          className="absolute top-0 inset-x-0 md:hidden bg-cover bg-no-repeat z-10 w-full"
+        />
+        <Image
+          src="/bg-header-desktop.png"
+          alt="Illustration"
+          width={1439}
+          height={363}
+          className="absolute top-0 inset-x-0 md:block hidden bg-cover bg-no-repeat z-10 w-full"
+        />
         {children}
       </body>
     </html>
