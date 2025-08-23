@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Bai_Jamjuree } from "next/font/google";
-import Image from "next/image";
 
 import "./globals.css";
 
@@ -20,24 +19,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body
         className={`${baiJamjuree.className} relative bg-white antialiased`}
       >
-        <Image
-          src="/bg-header-mobile.png"
-          alt="Illustration"
-          width={375}
-          height={363}
-          className="absolute inset-x-0 top-0 z-10 w-full bg-cover bg-no-repeat md:hidden"
-        />
-        <Image
-          src="/bg-header-desktop.png"
-          alt="Illustration"
-          width={1439}
-          height={363}
-          className="absolute inset-x-0 top-0 z-10 hidden w-full bg-cover bg-no-repeat md:block"
-        />
+        <div className="absolute inset-x-0 top-0 z-10 h-[363px] w-full bg-[url('/bg-header-mobile.png')] bg-cover bg-no-repeat md:hidden" />
+        <div className="absolute inset-x-0 top-0 z-10 hidden h-[363px] w-full bg-[url('/bg-header-desktop.png')] bg-cover bg-no-repeat md:block" />
         {children}
       </body>
     </html>
