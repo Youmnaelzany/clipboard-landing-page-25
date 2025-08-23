@@ -1,4 +1,3 @@
-// eslint.config.mjs
 import { FlatCompat } from "@eslint/eslintrc";
 import { dirname } from "path";
 import { fileURLToPath } from "url";
@@ -11,17 +10,6 @@ const compat = new FlatCompat({
 });
 
 const eslintConfig = [
-  // Ignore patterns
-  {
-    ignores: [
-      ".next/**",
-      "node_modules/**",
-      "dist/**",
-      "build/**",
-      "next-env.d.ts",
-    ],
-  },
-
   // Base configurations
   ...compat.extends("next/core-web-vitals", "next/typescript", "prettier"),
 
@@ -100,14 +88,13 @@ const eslintConfig = [
         },
       ],
       "@typescript-eslint/no-explicit-any": ["warn"],
-      // Note: prefer-const is a core ESLint rule, not @typescript-eslint
+      "@typescript-eslint/prefer-const": ["error"],
       "@typescript-eslint/no-var-requires": ["error"],
       "@typescript-eslint/explicit-function-return-type": ["off"],
       "@typescript-eslint/explicit-module-boundary-types": ["off"],
       "@typescript-eslint/no-non-null-assertion": ["warn"],
-      // These rules require type information and can be problematic
-      // "@typescript-eslint/prefer-nullish-coalescing": ["error"],
-      // "@typescript-eslint/prefer-optional-chain": ["error"],
+      "@typescript-eslint/prefer-nullish-coalescing": ["error"],
+      "@typescript-eslint/prefer-optional-chain": ["error"],
 
       // Import rules
       "import/order": [

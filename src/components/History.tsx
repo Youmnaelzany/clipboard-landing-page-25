@@ -10,11 +10,11 @@ const History = () => {
         <div className="mb-16 md:mb-14">
           <Image src="/logo.svg" alt="Logo" width={125} height={125} />
         </div>
-        <div className="mb-14 flex  flex-col items-center justify-center space-y-4 text-center md:mb-12 ">
+        <div className="mb-14 flex flex-col items-center justify-center space-y-4 text-center md:mb-12">
           <h1 className="text-[2rem] leading-[125%] font-semibold tracking-[0.031rem] text-[#4C545C] md:text-[2.4rem] md:tracking-[-0.044rem] lg:text-[2.875rem]">
             A history of everything you copy
           </h1>
-          <p className="text-base leading-[150%] tracking-[0.009rem] text-[#9EABB2] md:text-xl md:max-w-[40rem] lg:max-w-[45.625rem] max-w-[21rem]">
+          <p className="max-w-[21rem] text-base leading-[150%] tracking-[0.009rem] text-[#9EABB2] md:max-w-[40rem] md:text-xl lg:max-w-[45.625rem]">
             Clipboard allows you to track and organize everything you copy.
             Instantly access your clipboard on all your devices.
           </p>
@@ -23,14 +23,14 @@ const History = () => {
           <Button
             type="button"
             size={"lg"}
-            className="bg-[#26BBA4] text-white hover:shadow-2xl rounded-full"
+            className="rounded-full bg-[#26BBA4] text-white hover:shadow-2xl"
           >
             Download for iOS
           </Button>
           <Button
             type="button"
             size={"lg"}
-            className="bg-[#6174FF] text-white hover:shadow-2xl rounded-full"
+            className="rounded-full bg-[#6174FF] text-white hover:shadow-2xl"
           >
             Download for Mac
           </Button>

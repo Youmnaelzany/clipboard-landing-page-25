@@ -22,21 +22,21 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${baiJamjuree.className} bg-white relative antialiased`}
+        className={`${baiJamjuree.className} relative bg-white antialiased`}
       >
         <Image
           src="/bg-header-mobile.png"
           alt="Illustration"
           width={375}
           height={363}
-          className="absolute top-0 inset-x-0 md:hidden bg-cover bg-no-repeat z-10 w-full"
+          className="absolute inset-x-0 top-0 z-10 w-full bg-cover bg-no-repeat md:hidden"
         />
         <Image
           src="/bg-header-desktop.png"
           alt="Illustration"
           width={1439}
           height={363}
-          className="absolute top-0 inset-x-0 md:block hidden bg-cover bg-no-repeat z-10 w-full"
+          className="absolute inset-x-0 top-0 z-10 hidden w-full bg-cover bg-no-repeat md:block"
         />
         {children}
       </body>

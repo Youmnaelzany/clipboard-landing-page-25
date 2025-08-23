@@ -5,7 +5,7 @@ import Wrapper from "./Wrapper";
 const Companies = () => {
   return (
     <section className="pt-32">
-      <Wrapper className="flex flex-col items-center justify-center md:flex-row md:flex-wrap gap-y-14 md:gap-x-20 lg:gap-x-24">
+      <Wrapper className="flex flex-col items-center justify-center gap-y-14 md:flex-row md:flex-wrap md:gap-x-20 lg:gap-x-24">
         <Image
           src="/logo-google.png"
           alt="Google Logo"
